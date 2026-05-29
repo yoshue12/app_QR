@@ -1,5 +1,4 @@
 import flet as ft
-import pyperclip
 from convert import Create_QR
 
 def main(page: ft.Page):
